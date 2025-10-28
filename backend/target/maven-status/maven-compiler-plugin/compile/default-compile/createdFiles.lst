@@ -1,0 +1,13 @@
+com/modernlibrary/service/ItemService.class
+com/modernlibrary/web/ItemController.class
+com/modernlibrary/service/IssueService.class
+com/modernlibrary/spec/ItemSpecifications.class
+com/modernlibrary/model/Issue.class
+com/modernlibrary/LibraryBackendApplication.class
+com/modernlibrary/repo/IssueRepository.class
+com/modernlibrary/web/IssueController.class
+com/modernlibrary/model/Item.class
+com/modernlibrary/config/WebConfig.class
+com/modernlibrary/repo/ItemRepository.class
+com/modernlibrary/web/IssueController$IssueRequest.class
+com/modernlibrary/model/ItemType.class

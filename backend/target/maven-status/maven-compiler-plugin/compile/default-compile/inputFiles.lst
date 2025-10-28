@@ -1,0 +1,12 @@
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/LibraryBackendApplication.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/config/WebConfig.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/model/Issue.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/model/Item.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/model/ItemType.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/repo/IssueRepository.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/repo/ItemRepository.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/service/IssueService.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/service/ItemService.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/spec/ItemSpecifications.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/web/IssueController.java
+/Users/sandeepkumar/Desktop/Modern Library System/CascadeProjects/windsurf-project/library-management-system/backend/src/main/java/com/modernlibrary/web/ItemController.java
